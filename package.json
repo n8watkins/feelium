@@ -68,7 +68,7 @@
     "tailwindcss": "^4",
     "tsx": "^4.23.15",
     "typescript": "^6",
-    "wrangler": "4.161.0"
+    "wrangler": "4.172.1"
   },
   "overrides": {
     "@esbuild-kit/core-utils": {
