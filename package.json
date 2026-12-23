@@ -25,7 +25,6 @@
     "test:migrations": "tsx --test tests/migrations.integration.test.ts",
     "test:persistence": "tsx tests/checkin-persistence.test.ts",
     "test:persistence:local": "bash scripts/test-persistence-local.sh",
-    "release": "release-kit release",
     "release:check": "release-kit check && npm run lint && npm run typecheck && npm test && npm run build",
     "prepare": "git config core.hooksPath .githooks || true"
   },
@@ -63,7 +62,7 @@
     "drizzle-kit": "^0.31.11",
     "eslint": "^10.14.0",
     "eslint-config-next": "16.4.6",
-    "release-kit": "github:n8watkins/release-kit#v2.10.1",
+    "release-kit": "github:n8watkins/release-kit#v3.0.1",
     "shadcn": "^4.23.0",
     "tailwindcss": "^4",
     "tsx": "^4.23.15",
